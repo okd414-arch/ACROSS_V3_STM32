@@ -3619,16 +3619,16 @@
 		(uuid "10a2aa57-12b5-4663-86c4-822f0d83f8c4")
 	)
 	(junction
-		(at 218.44 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "309917ab-48d6-5549-9a19-aa837657295a")
-	)
-	(junction
 		(at 223.52 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7f1231f7-4caf-5b75-830a-52169c1274b7")
+		(uuid "1548f87b-4949-4932-813c-b4bfd7bd239b")
+	)
+	(junction
+		(at 220.98 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "309917ab-48d6-5549-9a19-aa837657295a")
 	)
 	(junction
 		(at 52.07 49.53)
@@ -3637,14 +3637,14 @@
 		(uuid "88ad1bf9-e0db-4a20-8f96-bb2e3924d040")
 	)
 	(junction
-		(at 193.04 123.19)
+		(at 189.23 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4937d3f-e49d-5366-be8e-76bfb3a3841f")
 	)
 	(wire
 		(pts
-			(xy 195.58 123.19) (xy 193.04 123.19)
+			(xy 195.58 123.19) (xy 189.23 123.19)
 		)
 		(stroke
 			(width 0)
@@ -3804,7 +3804,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 105.41) (xy 223.52 97.79)
+			(xy 223.52 105.41) (xy 223.52 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3814,7 +3814,17 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 92.71) (xy 223.52 92.71)
+			(xy 215.9 121.92) (xy 220.98 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48a7657d-cb99-4853-bf37-27321c252cf4")
+	)
+	(wire
+		(pts
+			(xy 215.9 99.06) (xy 223.52 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3874,7 +3884,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 123.19) (xy 218.44 130.81)
+			(xy 220.98 121.92) (xy 220.98 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4004,7 +4014,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 102.87) (xy 215.9 92.71)
+			(xy 215.9 102.87) (xy 215.9 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4031,16 +4041,6 @@
 			(type default)
 		)
 		(uuid "897d74e2-d154-49e1-b1e5-2917891ebe30")
-	)
-	(wire
-		(pts
-			(xy 215.9 107.95) (xy 215.9 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "908fad65-f69e-51bd-8d3c-742f36b69a4c")
 	)
 	(wire
 		(pts
@@ -4144,7 +4144,17 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 123.19) (xy 193.04 130.81)
+			(xy 215.9 121.92) (xy 215.9 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7c1e8a9-cbd4-4a0e-91ac-3d7467a0b310")
+	)
+	(wire
+		(pts
+			(xy 189.23 123.19) (xy 189.23 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4161,16 +4171,6 @@
 			(type default)
 		)
 		(uuid "c3579cd9-31f5-4f02-b3c8-b61157556269")
-	)
-	(wire
-		(pts
-			(xy 215.9 123.19) (xy 218.44 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca87ec4a-7b89-5de3-a152-0f575eec1c18")
 	)
 	(wire
 		(pts
@@ -4851,90 +4851,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 231.14 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05c21fb6-fdd2-57f3-b360-5a7b110a3de0")
-		(property "Reference" "TP703"
-			(at 233.68 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_5V_D"
-			(at 233.68 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "547c4425-918a-5fb6-9301-4c99cb9e8ca4")
-		)
-		(instances
-			(project "09_domB_gps"
-				(path "/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "TP703")
-					(unit 1)
-				)
-			)
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "TP703")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:R")
 		(at 135.89 151.13 90)
 		(unit 1)
@@ -5262,7 +5178,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 193.04 120.65 0)
+		(at 189.23 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5272,7 +5188,7 @@
 		(dnp no)
 		(uuid "17d7696a-d92a-5cd6-a1c4-020521a4f1d3")
 		(property "Reference" "R712"
-			(at 194.31 119.38 0)
+			(at 190.5 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5283,7 +5199,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 194.31 121.92 0)
+			(at 190.5 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5294,7 +5210,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 193.04 120.65 0)
+			(at 189.23 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5305,7 +5221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 120.65 0)
+			(at 189.23 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5316,7 +5232,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 120.65 0)
+			(at 189.23 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6302,7 +6218,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_P9V_D")
-		(at 193.04 118.11 0)
+		(at 189.23 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6312,7 +6228,7 @@
 		(dnp no)
 		(uuid "324a9f15-e422-5a29-b509-e9984720cdfc")
 		(property "Reference" "#PWR09087"
-			(at 193.04 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6323,7 +6239,7 @@
 			)
 		)
 		(property "Value" "+9V_D"
-			(at 193.04 114.3 0)
+			(at 189.23 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6333,7 +6249,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6344,7 +6260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6271,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 118.11 0)
+			(at 189.23 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,7 +6733,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:C")
-		(at 223.52 95.25 0)
+		(at 223.52 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6827,7 +6743,7 @@
 		(dnp no)
 		(uuid "43244ed2-19d6-59aa-b550-c298aa67c85d")
 		(property "Reference" "C705"
-			(at 224.79 93.98 0)
+			(at 224.79 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6838,7 +6754,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 224.79 96.52 0)
+			(at 224.79 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6849,7 +6765,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 223.52 95.25 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6860,7 +6776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 95.25 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6871,7 +6787,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 223.52 95.25 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7082,7 +6998,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:C")
-		(at 185.42 105.41 0)
+		(at 181.61 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7092,7 +7008,7 @@
 		(dnp no)
 		(uuid "4ef6cc37-5409-59dd-a382-fc7d079d3519")
 		(property "Reference" "C704"
-			(at 186.69 104.14 0)
+			(at 182.88 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7103,7 +7019,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 186.69 106.68 0)
+			(at 182.88 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7114,7 +7030,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 185.42 105.41 0)
+			(at 181.61 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7125,7 +7041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 105.41 0)
+			(at 181.61 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7136,7 +7052,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 105.41 0)
+			(at 181.61 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7274,7 +7190,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 193.04 133.35 0)
+		(at 189.23 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7284,7 +7200,7 @@
 		(dnp no)
 		(uuid "5c01f66f-e81d-5e71-b068-75e5036fbe95")
 		(property "Reference" "R713"
-			(at 194.31 132.08 0)
+			(at 190.5 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7295,7 +7211,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 194.31 134.62 0)
+			(at 190.5 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7306,7 +7222,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 193.04 133.35 0)
+			(at 189.23 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7317,7 +7233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 133.35 0)
+			(at 189.23 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7328,7 +7244,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 133.35 0)
+			(at 189.23 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8228,89 +8144,6 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_GND_D")
-		(at 241.3 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "778b3127-6410-593f-90a4-a82a1347e3e4")
-		(property "Reference" "#PWR09106"
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_D"
-			(at 241.3 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2c78bfd3-5acb-5104-9ca5-816af72689dc")
-		)
-		(instances
-			(project "09_domB_gps"
-				(path "/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "#PWR09106")
-					(unit 1)
-				)
-			)
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "#PWR09106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACROSS_V3:PWR_GND_D")
 		(at 149.86 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -8394,7 +8227,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 218.44 120.65 0)
+		(at 220.98 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8404,7 +8237,7 @@
 		(dnp no)
 		(uuid "7d72c40e-419c-5cbc-b127-18bad230efca")
 		(property "Reference" "R714"
-			(at 219.71 119.38 0)
+			(at 222.25 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8415,7 +8248,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 219.71 121.92 0)
+			(at 222.25 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8426,7 +8259,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 218.44 120.65 0)
+			(at 220.98 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8437,7 +8270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 120.65 0)
+			(at 220.98 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8448,7 +8281,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 120.65 0)
+			(at 220.98 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8481,7 +8314,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_GND_D")
-		(at 218.44 135.89 0)
+		(at 220.98 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8491,7 +8324,7 @@
 		(dnp no)
 		(uuid "84406bee-7415-52be-82c8-b9902b2f2667")
 		(property "Reference" "#PWR09091"
-			(at 218.44 135.89 0)
+			(at 220.98 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8502,7 +8335,7 @@
 			)
 		)
 		(property "Value" "GND_D"
-			(at 218.44 139.7 0)
+			(at 220.98 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8512,7 +8345,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 135.89 0)
+			(at 220.98 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8523,7 +8356,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 135.89 0)
+			(at 220.98 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8534,7 +8367,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 135.89 0)
+			(at 220.98 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10315,89 +10148,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ACROSS_V3:PWR_P5V_D")
-		(at 231.14 148.59 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba23b033-a3d7-5a56-a534-206dbf654e76")
-		(property "Reference" "#PWR09105"
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V_D"
-			(at 231.14 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 231.14 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7bc6002e-5135-5a11-99c8-1810e5da5004")
-		)
-		(instances
-			(project "09_domB_gps"
-				(path "/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "#PWR09105")
-					(unit 1)
-				)
-			)
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "#PWR09105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:R")
 		(at 154.94 55.88 90)
 		(unit 1)
@@ -10484,7 +10234,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_P9V_D")
-		(at 185.42 102.87 0)
+		(at 181.61 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10494,7 +10244,7 @@
 		(dnp no)
 		(uuid "cc0fb1a7-e3ad-51f4-8e61-8d5a82c4539b")
 		(property "Reference" "#PWR09085"
-			(at 185.42 102.87 0)
+			(at 181.61 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10505,7 +10255,7 @@
 			)
 		)
 		(property "Value" "+9V_D"
-			(at 185.42 99.06 0)
+			(at 181.61 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10515,7 +10265,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 102.87 0)
+			(at 181.61 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10526,7 +10276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 102.87 0)
+			(at 181.61 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10537,7 +10287,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 102.87 0)
+			(at 181.61 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +10317,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_P5V_D")
-		(at 218.44 118.11 0)
+		(at 220.98 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10577,7 +10327,7 @@
 		(dnp no)
 		(uuid "cf9b7089-eb57-522a-9f66-52b2e94c5e44")
 		(property "Reference" "#PWR09090"
-			(at 218.44 118.11 0)
+			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10588,7 +10338,7 @@
 			)
 		)
 		(property "Value" "+5V_D"
-			(at 218.44 114.3 0)
+			(at 220.98 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10598,7 +10348,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.44 118.11 0)
+			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10609,7 +10359,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 118.11 0)
+			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10620,7 +10370,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 118.11 0)
+			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10909,7 +10659,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_GND_D")
-		(at 193.04 135.89 0)
+		(at 189.23 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10919,7 +10669,7 @@
 		(dnp no)
 		(uuid "da4f3260-59df-53be-8650-e2d33dd495b9")
 		(property "Reference" "#PWR09088"
-			(at 193.04 135.89 0)
+			(at 189.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10930,7 +10680,7 @@
 			)
 		)
 		(property "Value" "GND_D"
-			(at 193.04 139.7 0)
+			(at 189.23 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10940,7 +10690,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 135.89 0)
+			(at 189.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10951,7 +10701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 135.89 0)
+			(at 189.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10962,7 +10712,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 135.89 0)
+			(at 189.23 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11412,90 +11162,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 241.3 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb1e3176-3cc8-555a-947a-5461ebbf097d")
-		(property "Reference" "TP704"
-			(at 243.84 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_GND_D"
-			(at 243.84 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 241.3 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69a807b0-b315-5d8e-9bc0-ada2820680ff")
-		)
-		(instances
-			(project "09_domB_gps"
-				(path "/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "TP704")
-					(unit 1)
-				)
-			)
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/3bfaa551-c7ce-5ef3-9638-3fd775794cd5"
-					(reference "TP704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 74.93 62.23 270)
 		(unit 1)
@@ -11658,7 +11324,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 218.44 133.35 0)
+		(at 220.98 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11668,7 +11334,7 @@
 		(dnp no)
 		(uuid "f85445d2-3943-5e75-a58f-a8c46fcd957a")
 		(property "Reference" "R715"
-			(at 219.71 132.08 0)
+			(at 222.25 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11679,7 +11345,7 @@
 			)
 		)
 		(property "Value" "2.7k"
-			(at 219.71 134.62 0)
+			(at 222.25 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11690,7 +11356,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 218.44 133.35 0)
+			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11701,7 +11367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 133.35 0)
+			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11712,7 +11378,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 133.35 0)
+			(at 220.98 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11911,7 +11577,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_GND_D")
-		(at 185.42 107.95 0)
+		(at 181.61 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11921,7 +11587,7 @@
 		(dnp no)
 		(uuid "faa8c00b-e111-5d78-8d5a-2ab6d7aa7a86")
 		(property "Reference" "#PWR09086"
-			(at 185.42 107.95 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11932,7 +11598,7 @@
 			)
 		)
 		(property "Value" "GND_D"
-			(at 185.42 111.76 0)
+			(at 181.61 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11942,7 +11608,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 107.95 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11953,7 +11619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 107.95 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11964,7 +11630,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 107.95 0)
+			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1098,6 +1098,110 @@
         "pattern": "DDR_WEN"
       },
       {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A15"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A0_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A1_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A2_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A3_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A4_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A5_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A6_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A7_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A8_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A9_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A10_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A11_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A12_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A13_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A14_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_A15_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_BA0_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_BA1_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_BA2_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_CASN_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_CKE_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_CSN_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_ODT_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_RASN_M"
+      },
+      {
+        "netclass": "DDR_ADDR",
+        "pattern": "DDR_WEN_M"
+      },
+      {
         "netclass": "DDR_DIFF",
         "pattern": "DDR_CLKN"
       },
@@ -1587,9 +1691,9 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 700,
+    "annotate_start_num": 100,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -1734,7 +1838,7 @@
         "uuid": "51c71bd7-082e-50b5-bfc9-e38d265bca01"
       }
     ],
-    "used_designators": "D607-610,#PWR3098,#PWR6057-6062,#PWR8081-8082,#PWR9203-9206,R615,R718,SW202,SW602,C415-417,C615,C723,U406-408,U610,U713",
+    "used_designators": "D607-610,#PWR3098,#PWR6057-6062,#PWR8081-8082,#PWR9203-9206,R615,R718,SW202,SW602,C415-417,C615,C723,U406-408,U610,U713,SH1,SH201,SH701-704,SH??1",
     "variants": []
   },
   "sheets": [

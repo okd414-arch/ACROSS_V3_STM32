@@ -21,4 +21,9 @@
 	(fp_rect (start -3.2 -1.5) (end 10.2 13.5) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "282b3240-97d1-4dd2-a6b7-d2ed29410ccc"))
 	(fp_circle (center 0 -2.2) (end 0.3 -2.2) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS") (uuid "5fd07e8a-8f04-4f82-b8bb-ae7f98ef1765"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/ACROSS_V3.3dshapes/USB_A_Samtec_USB-A-S-X-X-TH_Horizontal.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 0.3937 0.3937 0.3937))
+		(rotate (xyz 0 0 0))
+	)
 )

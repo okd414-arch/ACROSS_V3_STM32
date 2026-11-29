@@ -17,4 +17,9 @@
 	(fp_line (start -4.35 4.1) (end 4.35 4.1) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "f69ca326-7e34-40bf-a329-019866eff230"))
 	(fp_rect (start -4.9 -4.4) (end 4.9 4.4) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "443f0d97-0902-438d-998a-92b177ce8b02"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/ACROSS_V3.3dshapes/L_PSPMAA0805_8.5x8.0mm.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 0.3937 0.3937 0.3937))
+		(rotate (xyz 0 0 0))
+	)
 )

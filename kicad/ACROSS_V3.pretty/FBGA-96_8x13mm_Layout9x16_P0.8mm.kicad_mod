@@ -122,4 +122,9 @@
 	(fp_line (start -4.1 -5.6) (end -3.1 -6.6) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "01d01f4c-92b9-42ee-932b-9d88ae9f5a07"))
 	(fp_rect (start -4.4 -6.9) (end 4.4 6.9) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "c382a26e-8290-4b5d-8176-c0a4aaa31b52"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/ACROSS_V3.3dshapes/FBGA-96_8x13mm_Layout9x16_P0.8mm.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 0.3937 0.3937 0.3937))
+		(rotate (xyz 0 0 0))
+	)
 )

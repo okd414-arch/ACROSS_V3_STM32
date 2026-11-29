@@ -65,4 +65,9 @@
 	(fp_line (start -11.15 -1) (end -11.15 -1) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "23dcda48-410f-4561-9eb5-c4429d2126f3"))
 	(fp_circle (center -11 -1.3) (end -10.8 -1.3) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS") (uuid "b0362625-505b-4d23-9e0b-3c549e70908f"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/ACROSS_V3.3dshapes/FPC_XDFC-0522-45P_0.5mm_BackFlip.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 0.3937 0.3937 0.3937))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -11,130 +11,6 @@
 		(company "ACROSS V3")
 	)
 	(lib_symbols
-		(symbol "0my_connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "T"
-				(at 2.54 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 1.27)
-					(radius 0.5334)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "0my_device:C"
 			(pin_numbers
 				(hide yes)
@@ -596,6 +472,145 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "0my_device:short_pad"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SH"
+				(at -2.54 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "short_pad"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "01_MY:short_pad"
+				(at -5.08 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "short_pad_0_0"
+				(rectangle
+					(start -1.27 0.762)
+					(end -0.254 -0.762)
+					(stroke
+						(width 0.1778)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.254 0.762)
+					(end 1.27 -0.762)
+					(stroke
+						(width 0.1778)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 0)
+					(end 1.27 0)
+					(stroke
+						(width 0.1778)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "short_pad_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 0.9906 0.9906)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9906 0.9906)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 0.9906 0.9906)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9906 0.9906)
 							)
 						)
 					)
@@ -5739,16 +5754,22 @@
 		(uuid "01de9e6e-7e38-4080-8f7d-c55f2987b467")
 	)
 	(junction
+		(at 252.73 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11369703-8f9b-4bc0-b3c9-76287ae6f0a8")
+	)
+	(junction
+		(at 68.58 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1286cdd4-0567-41f3-8f41-4ab7e72f870b")
+	)
+	(junction
 		(at 88.9 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2846ef73-f9e7-4b3c-abeb-36cbd5799cef")
-	)
-	(junction
-		(at 76.2 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "29f0412a-6371-45f1-ae14-b069c3dcf948")
 	)
 	(junction
 		(at 48.26 146.05)
@@ -5769,18 +5790,6 @@
 		(uuid "475cc9f0-52d0-4247-8d2f-b04ad3c9bb7b")
 	)
 	(junction
-		(at 101.6 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4b4eb428-b89d-4269-aff5-c5b2c8fee8be")
-	)
-	(junction
-		(at 60.96 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "594eb64c-3f19-482c-89fd-60887786beb5")
-	)
-	(junction
 		(at 96.52 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5799,7 +5808,7 @@
 		(uuid "66d80fca-d383-460a-b20b-285c81085bad")
 	)
 	(junction
-		(at 69.85 86.36)
+		(at 62.23 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a46f7b7-f9d3-44d9-bfdd-d777d8d5722f")
@@ -5839,6 +5848,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74ecd3c6-7817-4aa6-a272-5a24faa69f4d")
+	)
+	(junction
+		(at 77.47 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c1e5a40-3b2d-5f6a-9c11-0d101a000001")
 	)
 	(junction
 		(at 184.15 128.27)
@@ -5895,10 +5910,16 @@
 		(uuid "d4bf2dca-3d74-4441-9f8b-0647a434dbd3")
 	)
 	(junction
-		(at 83.82 78.74)
+		(at 85.09 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d71ec437-55ab-5805-884f-f53e63355393")
+	)
+	(junction
+		(at 101.6 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea9b2130-98cc-4f06-8d7b-2cc709118564")
 	)
 	(no_connect
 		(at 111.76 88.9)
@@ -5994,7 +6015,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 78.74) (xy 60.96 78.74)
+			(xy 49.53 78.74) (xy 57.15 78.74)
 		)
 		(stroke
 			(width 0)
@@ -6044,16 +6065,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 78.74) (xy 64.77 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35e05fd9-3616-4780-bf5b-481154e87d39")
-	)
-	(wire
-		(pts
 			(xy 199.39 90.17) (xy 194.31 90.17)
 		)
 		(stroke
@@ -6081,16 +6092,6 @@
 			(type default)
 		)
 		(uuid "3ff7ae71-6591-5bd8-8e3b-598d57dc53be")
-	)
-	(wire
-		(pts
-			(xy 101.6 78.74) (xy 111.76 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bcf18a8-0331-44cb-942c-e0c5f1ebf2b0")
 	)
 	(wire
 		(pts
@@ -6164,7 +6165,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 86.36) (xy 69.85 93.98)
+			(xy 62.23 86.36) (xy 62.23 93.98)
 		)
 		(stroke
 			(width 0)
@@ -6294,7 +6295,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 86.36) (xy 76.2 86.36)
+			(xy 62.23 86.36) (xy 68.58 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6354,16 +6355,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 78.74) (xy 101.6 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e775eb0-1b31-4f92-8bdc-a19d4648aba5")
-	)
-	(wire
-		(pts
 			(xy 44.45 146.05) (xy 48.26 146.05)
 		)
 		(stroke
@@ -6371,6 +6362,16 @@
 			(type default)
 		)
 		(uuid "9ec3dab6-18be-5ad7-a857-525a4a871be9")
+	)
+	(wire
+		(pts
+			(xy 252.73 105.41) (xy 260.35 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a521f48e-0d18-4e94-b295-222de71cd667")
 	)
 	(wire
 		(pts
@@ -6424,7 +6425,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 105.41) (xy 240.03 105.41)
+			(xy 240.03 105.41) (xy 252.73 105.41)
 		)
 		(stroke
 			(width 0)
@@ -6441,16 +6442,6 @@
 			(type default)
 		)
 		(uuid "b6c02cc4-572a-474f-85e5-54e82893dc2d")
-	)
-	(wire
-		(pts
-			(xy 232.41 139.7) (xy 234.95 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7889299-848f-4874-a9be-ebbc71928cc8")
 	)
 	(wire
 		(pts
@@ -6554,13 +6545,33 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 78.74) (xy 76.2 78.74)
+			(xy 156.21 143.51) (xy 154.94 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9b0794d-c3b2-4354-9d60-d5e1e010b0a8")
+	)
+	(wire
+		(pts
+			(xy 67.31 78.74) (xy 68.58 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "dfff1602-41e1-5c20-9fd6-7eaade2a0f56")
+	)
+	(wire
+		(pts
+			(xy 149.86 143.51) (xy 148.59 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3fad04c-cccb-4521-8b8f-c5de3f4a0a6e")
 	)
 	(wire
 		(pts
@@ -6574,6 +6585,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 78.74) (xy 101.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e49ebdbf-c67b-4793-8665-901203da0359")
+	)
+	(wire
+		(pts
 			(xy 105.41 173.99) (xy 105.41 151.13)
 		)
 		(stroke
@@ -6581,6 +6602,16 @@
 			(type default)
 		)
 		(uuid "e72af2d8-a435-50bd-9d90-56142c3e7517")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 111.76 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b212ba-fb46-4770-b895-0de053c30fc6")
 	)
 	(wire
 		(pts
@@ -6611,16 +6642,6 @@
 			(type default)
 		)
 		(uuid "ee35274b-b319-46c6-a064-6092b6685976")
-	)
-	(wire
-		(pts
-			(xy 228.6 152.4) (xy 228.6 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f24e6104-e258-4f2c-9d90-36f2082129d6")
 	)
 	(wire
 		(pts
@@ -6703,17 +6724,7 @@
 		(uuid "bfe82893-5d3e-4e97-8ab5-5ed8758db070")
 	)
 	(label "PM_BST"
-		(at 232.41 139.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e6e1e91a-2098-478b-87b6-0c7318a3d3fd")
-	)
-	(label "PM_BST"
-		(at 250.19 105.41 0)
+		(at 260.35 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6902,85 +6913,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 222.25 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "008ae876-8e4a-59a9-a072-8253e8f55a7f")
-		(property "Reference" "TP111"
-			(at 219.71 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDD_SD"
-			(at 224.79 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fda70d0-bced-5904-b9fe-0657a7867eab")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP111")
-					(unit 1)
 				)
 			)
 		)
@@ -7556,7 +7488,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 69.85 96.52 0)
+		(at 62.23 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7566,7 +7498,7 @@
 		(dnp no)
 		(uuid "08f38089-65b4-5af6-8677-163708ea9ed2")
 		(property "Reference" "R101"
-			(at 71.12 95.25 0)
+			(at 63.5 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7577,7 +7509,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 71.12 97.79 0)
+			(at 63.5 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7588,7 +7520,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 69.85 96.52 0)
+			(at 62.23 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7599,7 +7531,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 96.52 0)
+			(at 62.23 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7542,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 96.52 0)
+			(at 62.23 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7630,85 +7562,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "R101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 186.69 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "08f7f425-16f4-5eda-ad91-ffd6534938ed")
-		(property "Reference" "TP106"
-			(at 184.15 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDD"
-			(at 189.23 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c8bcf6ab-0b91-5230-b661-699157a1d2cc")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP106")
 					(unit 1)
 				)
 			)
@@ -8509,7 +8362,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 69.85 99.06 0)
+		(at 62.23 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8519,7 +8372,7 @@
 		(dnp no)
 		(uuid "11392081-c332-5558-ac17-d2cda3dd5e10")
 		(property "Reference" "#PWR01006"
-			(at 69.85 99.06 0)
+			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8530,7 +8383,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 102.87 0)
+			(at 62.23 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8541,7 +8394,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 99.06 0)
+			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8552,7 +8405,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 99.06 0)
+			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8563,7 +8416,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 99.06 0)
+			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9610,84 +9463,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 123.19 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2a0bea77-618a-526b-aa77-58c446ee2c3e")
-		(property "Reference" "TP102"
-			(at 125.73 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_5V"
-			(at 125.73 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6b286476-cbfd-59e2-9b05-f50374136ba1")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 34.29 156.21 0)
 		(unit 1)
@@ -9919,83 +9694,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "R115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACROSS_V3:PWR_VDD_USB")
-		(at 205.74 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3283ec3e-3266-5477-95a4-e18bb80c16e3")
-		(property "Reference" "#PWR02072"
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD_USB"
-			(at 205.74 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4aa06f1c-088f-54ba-96f9-977d1d434b98")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02072")
 					(unit 1)
 				)
 			)
@@ -10776,83 +10474,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_schematic:+5V")
-		(at 123.19 165.1 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "408e2d8d-36a1-5957-b0f9-38a3296e7392")
-		(property "Reference" "#PWR01048"
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 123.19 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 123.19 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3a34bd40-05bb-50dc-819e-524401644f8c")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR01048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:VDD")
 		(at 204.47 67.31 0)
 		(unit 1)
@@ -11082,84 +10703,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 64.77 123.19 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "452e4a30-d343-517b-b597-955a9feb73d6")
-		(property "Reference" "TP101"
-			(at 62.23 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_24V"
-			(at 62.23 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45ef6d28-d05b-5cd7-8e27-5b9f091b550b")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:C")
 		(at 242.57 69.85 0)
 		(unit 1)
@@ -11235,83 +10778,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "C137")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:VDDA")
-		(at 198.12 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "49f365f6-f688-50e9-97f9-4bff515ccdd7")
-		(property "Reference" "#PWR02071"
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDDA"
-			(at 198.12 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "772b86cb-5fd7-54a4-bf73-062103b2a57d")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02071")
 					(unit 1)
 				)
 			)
@@ -11792,83 +11258,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ACROSS_V3:PWR_VDD_CORE")
-		(at 172.72 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5253a334-fc37-5cea-8165-e98f67564376")
-		(property "Reference" "#PWR02067"
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD_CORE"
-			(at 172.72 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "089df482-8f75-57c7-a124-83bc43159479")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02067")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 248.92 54.61 0)
 		(unit 1)
@@ -12104,85 +11493,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 191.77 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "551b3660-c385-5017-af9b-86a69f01654b")
-		(property "Reference" "TP107"
-			(at 189.23 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_3.3V"
-			(at 194.31 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f085b7e-d82b-58b7-8f97-fa77fbb2d20e")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:C")
 		(at 248.92 52.07 0)
 		(unit 1)
@@ -12265,7 +11575,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 60.96 82.55 270)
+		(at 77.47 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12275,7 +11585,7 @@
 		(dnp no)
 		(uuid "563338f7-f938-5b13-93e4-e7438260b26f")
 		(property "Reference" "D101"
-			(at 64.77 81.28 270)
+			(at 81.28 81.28 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12285,7 +11595,7 @@
 			)
 		)
 		(property "Value" "SMBJ28A (TVS)"
-			(at 59.69 91.44 270)
+			(at 82.55 90.17 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12295,7 +11605,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 60.96 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12306,7 +11616,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12317,7 +11627,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12328,7 +11638,7 @@
 			)
 		)
 		(property "LCSC" "C553979"
-			(at 60.96 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12426,83 +11736,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "#PWR02002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:VDD")
-		(at 186.69 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "56b48e52-ac2b-5d0a-a7e8-fcb165be33a6")
-		(property "Reference" "#PWR02069"
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 186.69 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 186.69 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8073c75-2602-54db-a758-00eba7645f93")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02069")
 					(unit 1)
 				)
 			)
@@ -13216,83 +12449,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ACROSS_V3:PWR_VDD_DDR")
-		(at 180.34 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "64f070a6-787a-58df-adf5-614e14c4051f")
-		(property "Reference" "#PWR02068"
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD_DDR"
-			(at 180.34 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "daed7d3d-5783-5f76-9073-d6184093ce50")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02068")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 219.71 53.34 0)
 		(unit 1)
@@ -13606,7 +12762,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 60.96 86.36 0)
+		(at 77.47 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13616,7 +12772,7 @@
 		(dnp no)
 		(uuid "689cd835-20e4-5b28-9c4c-cc0285708eec")
 		(property "Reference" "#PWR01005"
-			(at 60.96 86.36 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13627,7 +12783,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 90.17 0)
+			(at 77.47 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13638,7 +12794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 86.36 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13649,7 +12805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 86.36 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13660,7 +12816,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 86.36 0)
+			(at 77.47 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13916,85 +13072,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 205.74 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d21a5de-929c-5014-9bb6-d2a2216cc425")
-		(property "Reference" "TP109"
-			(at 203.2 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDD_USB"
-			(at 208.28 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fee62164-f4d5-5c95-a8a6-46a54b6c738e")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACROSS_V3:PWR_VTT_DDR")
 		(at 240.03 118.11 270)
 		(unit 1)
@@ -14074,7 +13151,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 240.03 139.7 90)
+		(at 252.73 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14084,7 +13161,7 @@
 		(dnp no)
 		(uuid "70600c1c-d75b-50c5-b846-f29f0b51d234")
 		(property "Reference" "#PWR02025"
-			(at 240.03 139.7 0)
+			(at 252.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14095,7 +13172,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 243.84 139.7 90)
+			(at 252.73 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14107,7 +13184,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 139.7 0)
+			(at 252.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14118,7 +13195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 139.7 0)
+			(at 252.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14129,7 +13206,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 240.03 139.7 0)
+			(at 252.73 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14467,7 +13544,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:C")
-		(at 83.82 81.28 0)
+		(at 85.09 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14477,7 +13554,7 @@
 		(dnp no)
 		(uuid "75b7ed8e-4d74-5914-80fa-2ae5244bbc78")
 		(property "Reference" "C101"
-			(at 85.09 80.01 0)
+			(at 86.36 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14488,7 +13565,7 @@
 			)
 		)
 		(property "Value" "100nF/50V"
-			(at 85.09 82.55 0)
+			(at 86.36 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14499,7 +13576,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 83.82 81.28 0)
+			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14510,7 +13587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 81.28 0)
+			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14521,7 +13598,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 81.28 0)
+			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15216,7 +14293,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:+5V")
-		(at 148.59 143.51 270)
+		(at 156.21 143.51 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15226,7 +14303,7 @@
 		(dnp no)
 		(uuid "7e24c291-a9f1-5f8a-ad8f-4c6cb4ce3a36")
 		(property "Reference" "#PWR01042"
-			(at 148.59 143.51 0)
+			(at 156.21 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15237,7 +14314,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 152.4 143.51 270)
+			(at 160.02 143.51 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15248,7 +14325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 143.51 0)
+			(at 156.21 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15259,7 +14336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 143.51 0)
+			(at 156.21 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15270,7 +14347,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 143.51 0)
+			(at 156.21 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15375,7 +14452,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_PMOS_GSD")
-		(at 69.85 81.28 90)
+		(at 62.23 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15385,7 +14462,7 @@
 		(dnp no)
 		(uuid "8002e83e-d7c4-5d5b-95b4-3450c2f5ebd4")
 		(property "Reference" "Q101"
-			(at 69.85 71.12 90)
+			(at 62.23 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15395,7 +14472,7 @@
 			)
 		)
 		(property "Value" "DMP4065S-7"
-			(at 69.85 73.66 90)
+			(at 62.23 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15405,7 +14482,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 69.85 81.28 0)
+			(at 62.23 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15416,7 +14493,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 81.28 0)
+			(at 62.23 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15427,7 +14504,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 81.28 0)
+			(at 62.23 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15438,7 +14515,7 @@
 			)
 		)
 		(property "LCSC" "C182476"
-			(at 69.85 81.28 0)
+			(at 62.23 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,85 +14538,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "Q101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 180.34 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "828fd866-05a7-5d72-9c1f-ef8124c3af5e")
-		(property "Reference" "TP105"
-			(at 177.8 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDD_DDR"
-			(at 182.88 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 180.34 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "82f18f2b-ee61-5da5-96cf-283b48c50cf7")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP105")
 					(unit 1)
 				)
 			)
@@ -15862,83 +14860,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "L104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:+3.3V")
-		(at 191.77 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "860056ed-570e-5c58-bce9-046786166d0b")
-		(property "Reference" "#PWR02070"
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 191.77 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 191.77 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "37cd2659-f5a7-5b1b-9cf3-a309383d196d")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02070")
 					(unit 1)
 				)
 			)
@@ -16659,84 +15580,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_schematic:GND")
-		(at 228.6 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "93740329-a93d-50ee-814d-9574989fd560")
-		(property "Reference" "#PWR02075"
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 228.6 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70554c7a-6d68-5cf9-9c94-1ab9aaac187d")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "ACROSS_V3:PWR_VDD_USB")
 		(at 242.57 67.31 0)
 		(unit 1)
@@ -17447,85 +16290,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 198.12 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a057298e-e575-5069-ba5b-ba9536a54ca6")
-		(property "Reference" "TP108"
-			(at 195.58 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDDA"
-			(at 200.66 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e22fbd6f-b3c6-5794-a525-6801cd8189bc")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:+5V")
 		(at 189.23 85.09 90)
 		(unit 1)
@@ -17996,83 +16760,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ACROSS_V3:PWR_VTT_DDR")
-		(at 213.36 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a8013a29-8c4b-58a2-8522-c5247329612f")
-		(property "Reference" "#PWR02073"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VTT_DDR"
-			(at 213.36 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d860a666-5914-54b1-b554-3d0ba3f8922f")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02073")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 54.61 163.83 0)
 		(unit 1)
@@ -18251,7 +16938,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560"
+		(property "Value" "820"
 			(at 154.94 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18386,84 +17073,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "C127")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 133.35 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aec462da-9536-54f9-a7b1-b05d3a107dff")
-		(property "Reference" "TP103"
-			(at 135.89 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_GND"
-			(at 135.89 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5624beaf-3408-50c2-bdd1-8c68d80f7e59")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP103")
 					(unit 1)
 				)
 			)
@@ -21031,85 +19640,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 228.6 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7136968-c843-565b-ac2c-38c82ddcea3d")
-		(property "Reference" "TP112"
-			(at 226.06 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_GND"
-			(at 231.14 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 228.6 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 228.6 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c45ed7fc-3772-55f5-a75e-b716d6c3298a")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 152.4 109.22 0)
 		(unit 1)
@@ -21422,6 +19952,87 @@
 		)
 	)
 	(symbol
+		(lib_id "0my_device:short_pad")
+		(at 152.4 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d92a43a5-bfb1-42d4-b0b8-5e2521668445")
+		(property "Reference" "SH201"
+			(at 152.4 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "short_pad"
+			(at 153.67 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 147.32 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9aa18c4-f2a1-470a-a735-a7c1ea36c038")
+		)
+		(pin "1"
+			(uuid "1d15e766-9fcd-43b6-8184-2a7f386d4eb8")
+		)
+		(instances
+			(project "ACROSS_V3"
+				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
+					(reference "SH201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "0my_device:C")
 		(at 254 130.81 90)
 		(unit 1)
@@ -21502,7 +20113,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 76.2 82.55 270)
+		(at 68.58 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21512,7 +20123,7 @@
 		(dnp no)
 		(uuid "dc6a486e-813c-5e3a-b821-d6f8a0ad1a59")
 		(property "Reference" "D102"
-			(at 80.01 80.01 270)
+			(at 72.39 80.01 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21522,7 +20133,7 @@
 			)
 		)
 		(property "Value" "BZT52C12 (12V)"
-			(at 77.47 88.9 270)
+			(at 69.85 88.9 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21532,7 +20143,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 76.2 82.55 0)
+			(at 68.58 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21543,7 +20154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 82.55 0)
+			(at 68.58 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21554,7 +20165,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 76.2 82.55 0)
+			(at 68.58 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21653,85 +20264,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "#PWR01001")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 172.72 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "debd2777-8692-5b30-b30f-9a64ee3f6ccf")
-		(property "Reference" "TP104"
-			(at 170.18 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VDD_CORE"
-			(at 175.26 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 172.72 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9d9fa778-0658-5ba4-a349-83cf0d7215a4")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP104")
 					(unit 1)
 				)
 			)
@@ -21972,83 +20504,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_schematic:+24V")
-		(at 64.77 123.19 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1d17f6a-1bce-573c-b77a-3e8cea31c4d7")
-		(property "Reference" "#PWR01019"
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 64.77 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 64.77 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b0f2b82-954d-5ede-887c-fadc91693577")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR01019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_schematic:GND")
 		(at 231.14 72.39 0)
 		(unit 1)
@@ -22128,7 +20583,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 83.82 83.82 0)
+		(at 85.09 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22138,7 +20593,7 @@
 		(dnp no)
 		(uuid "e40bb441-a5af-526d-8bab-3266d156424f")
 		(property "Reference" "#PWR01008"
-			(at 83.82 83.82 0)
+			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22149,7 +20604,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 87.63 0)
+			(at 85.09 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22160,7 +20615,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 83.82 0)
+			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22171,7 +20626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 83.82 0)
+			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22182,7 +20637,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 83.82 0)
+			(at 85.09 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22590,162 +21045,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
 					(reference "L106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACROSS_V3:PWR_VDD_SD")
-		(at 222.25 151.13 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9adab19-828e-515f-8972-26d2ca06c532")
-		(property "Reference" "#PWR02074"
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD_SD"
-			(at 222.25 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "637e27fa-fd4b-5be4-81b7-ecb01eaaef78")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR02074")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_connector:TestPoint")
-		(at 213.36 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ea7a9fc5-b539-5ca8-a3aa-1c3a6331883e")
-		(property "Reference" "TP110"
-			(at 210.82 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_VTT_DDR"
-			(at 215.9 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:TestPoint_Pad_D0.6mm"
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 213.36 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3db3ca5d-f8f3-5c64-8d01-708bf8abe6b3")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "TP110")
 					(unit 1)
 				)
 			)
@@ -23539,84 +21838,6 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 133.35 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8584ea0-af4b-5bd6-ab82-8f17ba26e02b")
-		(property "Reference" "#PWR01049"
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 133.35 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 133.35 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91c88907-bdf8-59bc-ad0e-3b638cb1a149")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "#PWR01049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:GND")
 		(at 196.85 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -23695,7 +21916,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 30.48 81.28 180)
+		(at 30.48 78.74 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23705,7 +21927,7 @@
 		(dnp no)
 		(uuid "fbd339d9-cd37-57a4-9454-bd061240f990")
 		(property "Reference" "J101"
-			(at 30.48 73.66 0)
+			(at 30.48 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23715,7 +21937,7 @@
 			)
 		)
 		(property "Value" "24V IN (端子)"
-			(at 30.48 88.9 0)
+			(at 30.48 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23725,7 +21947,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-2P_1x02_P2.54mm_Horizontal"
-			(at 30.48 81.28 0)
+			(at 30.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23736,7 +21958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 81.28 0)
+			(at 30.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23747,7 +21969,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.48 81.28 0)
+			(at 30.48 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23855,7 +22077,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:C")
-		(at 237.49 139.7 90)
+		(at 252.73 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23865,7 +22087,7 @@
 		(dnp no)
 		(uuid "fcb4bf14-4ad4-52ce-927a-96209dc41f27")
 		(property "Reference" "C117"
-			(at 234.61 138.43 90)
+			(at 255.27 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23875,7 +22097,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 240.37 138.43 90)
+			(at 255.27 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23885,7 +22107,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 237.49 139.7 0)
+			(at 252.73 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23896,7 +22118,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 139.7 0)
+			(at 252.73 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23907,7 +22129,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 139.7 0)
+			(at 252.73 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -14422,12 +14422,6 @@
 		(uuid "bb66a59e-b073-55fd-b6b1-c42a5b72caa8")
 	)
 	(junction
-		(at 50.8 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6f46e31-2d5c-4f29-b957-f80eeb38271a")
-	)
-	(junction
 		(at 109.22 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15127,16 +15121,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 154.94) (xy 50.8 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "889798a7-8cb4-5366-a28a-86d2236ff2a1")
-	)
-	(wire
-		(pts
 			(xy 100.33 123.19) (xy 100.33 125.73)
 		)
 		(stroke
@@ -15287,7 +15271,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 154.94) (xy 64.77 154.94)
+			(xy 41.91 154.94) (xy 64.77 154.94)
 		)
 		(stroke
 			(width 0)
@@ -22426,87 +22410,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_device:C")
-		(at 50.8 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "26b0a5e2-c612-5924-b1c0-88894dca6a64")
-		(property "Reference" "C413"
-			(at 52.07 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 52.07 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:chip1608b"
-			(at 50.8 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ae64262-7608-5a5b-9e0f-7cdb2f0dec44")
-		)
-		(pin "2"
-			(uuid "bc672189-0682-5b24-aad0-7cf880e029f3")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/36084661-7a1e-57e1-9154-e096c6f562ae"
-					(reference "C413")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Micro_SD_Card_Det1")
 		(at 102.87 73.66 0)
 		(unit 1)
@@ -25361,84 +25264,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_schematic:GND")
-		(at 50.8 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6e490a86-f0c7-5105-a5fd-30cad2b2b0db")
-		(property "Reference" "#PWR06051"
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ec915a74-73bd-56fa-a976-42ed822e4cf8")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/36084661-7a1e-57e1-9154-e096c6f562ae"
-					(reference "#PWR06051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:C")
 		(at 45.72 35.56 0)
 		(unit 1)
@@ -25609,7 +25434,7 @@
 		(dnp no)
 		(uuid "7ae2b0c0-300f-5e0e-b511-b6ba93cdc354")
 		(property "Reference" "J404"
-			(at 21.59 153.67 0)
+			(at 17.78 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33683,7 +33508,7 @@
 		(dnp no)
 		(uuid "cb4794e2-3c64-5794-aa39-448e8eec71d6")
 		(property "Reference" "J402"
-			(at 22.86 107.95 0)
+			(at 17.78 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
