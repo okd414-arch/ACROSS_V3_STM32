@@ -1,5 +1,5 @@
 import re, sys, glob
-sys.path.insert(0, 'C:/Users/USER/AppData/Local/Temp/w')
+sys.path.insert(0, __import__('os').path.expanduser('~/AppData/Local/Temp/w'))
 from compress_forms import forms
 
 CR = chr(13); LF = chr(10)

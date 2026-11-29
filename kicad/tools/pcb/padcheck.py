@@ -1,5 +1,5 @@
 import re, sys, glob, os
-sys.path.insert(0, 'C:/Users/USER/AppData/Local/Temp/w')
+sys.path.insert(0, __import__('os').path.expanduser('~/AppData/Local/Temp/w'))
 import pcbnew
 from sx import parse, q, find
 

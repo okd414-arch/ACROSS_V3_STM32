@@ -5,7 +5,7 @@ from pcbnew import VECTOR2I, FromMM, ToMM
 
 KICAD = 'C:/MyWorks/ACROSS_V3_STM32/kicad'
 OUT = KICAD + '/ACROSS_V3.kicad_pcb'
-XML = 'C:/Users/USER/AppData/Local/Temp/w/final.xml'
+XML = __import__('os').path.expanduser('~/AppData/Local/Temp/w/final.xml')
 W, H = 190.0, 110.0
 EDGE = 3.0   # keep parts this far from the edge (non-edge parts)
 

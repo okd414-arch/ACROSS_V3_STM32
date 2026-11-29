@@ -1,5 +1,5 @@
 import re
-src = open('C:/Users/USER/AppData/Local/Temp/w/mkfp.py', encoding='utf8').read()
+src = open(__import__('os').path.expanduser('~/AppData/Local/Temp/w/mkfp.py'), encoding='utf8').read()
 exec(src[:src.index('# ---------- 1. FPC')])
 
 ref = open('C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_BGA.pretty/Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm.kicad_mod', encoding='utf8').read()
