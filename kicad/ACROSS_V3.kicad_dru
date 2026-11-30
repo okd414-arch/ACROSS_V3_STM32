@@ -55,3 +55,23 @@
   (condition "A.NetClass == 'USB_DIFF'")
   (constraint track_width (min 0.1mm) (opt 0.12mm))
   (constraint diff_pair_gap (min 0.1mm) (opt 0.16mm)))
+
+
+# DDR3L の等長 (AN5122 Rev 3、2026-11-30)。A/C は直列抵抗をまたぐので DRC では見られない -> tools/pcb/ddr_total.py
+# バイトごとのグループ内の長さの差 (DQ・DQM・DQS P/N の最長 - 最短)。AN5122 は DQS から ±1.016mm、ユーザーの判断で ±2mm (2026-11-30)。
+# DRC の skew は「グループ内の最長 - 最短」しか見られず、DQS 基準の ±2mm は書けない。±2mm を満たすなら幅は最大 4mm なので、4mm 超だけ違反にする。DQS 基準の ±2mm は ddr_total.py で見る
+# 注意: matches は使えない (カスタムルールがコンパイルできなくなる)。== と || で並べる
+(rule "ddr_byte0_skew"
+  (condition "A.NetName == 'DDR_DQ0' || A.NetName == 'DDR_DQ1' || A.NetName == 'DDR_DQ2' || A.NetName == 'DDR_DQ3' || A.NetName == 'DDR_DQ4' || A.NetName == 'DDR_DQ5' || A.NetName == 'DDR_DQ6' || A.NetName == 'DDR_DQ7' || A.NetName == 'DDR_DQM0' || A.NetName == 'DDR_DQS0P' || A.NetName == 'DDR_DQS0N'")
+  (constraint skew (max 4mm)))
+(rule "ddr_byte1_skew"
+  (condition "A.NetName == 'DDR_DQ8' || A.NetName == 'DDR_DQ9' || A.NetName == 'DDR_DQ10' || A.NetName == 'DDR_DQ11' || A.NetName == 'DDR_DQ12' || A.NetName == 'DDR_DQ13' || A.NetName == 'DDR_DQ14' || A.NetName == 'DDR_DQ15' || A.NetName == 'DDR_DQM1' || A.NetName == 'DDR_DQS1P' || A.NetName == 'DDR_DQS1N'")
+  (constraint skew (max 4mm)))
+# 差動ペアの P/N の差 (AN5122 に値はなく、ユーザーの判断で 2mm、2026-11-30)
+(rule "ddr_diff_pn_skew"
+  (condition "A.NetClass == 'DDR_DIFF'")
+  (constraint skew (max 2mm) (within_diff_pairs)))
+# CLK は最大 120mm
+(rule "ddr_clk_max"
+  (condition "A.NetName == 'DDR_CLKP' || A.NetName == 'DDR_CLKN'")
+  (constraint length (max 120mm)))

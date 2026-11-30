@@ -2542,122 +2542,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ACROSS_V3:PWR_VTT_DDR"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VTT_DDR"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "power-flag symbol VTT_DDR (0my_schematic:+3.3V と同じ形)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_VTT_DDR_0_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy 1.27 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "PWR_VTT_DDR_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ACROSS_V3:STM32MP157AAA3"
 			(pin_names
 				(offset 1.016)
@@ -14545,7 +14429,7 @@
 		(uuid "acd1117d-f0dc-44ee-9661-eb626321bae9")
 	)
 	(label "DDR_ZQ"
-		(at 232.41 156.21 90)
+		(at 218.44 138.43 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15545,7 +15429,7 @@
 	)
 	(global_label "DDR_CLKP"
 		(shape bidirectional)
-		(at 267.97 152.4 90)
+		(at 254 134.62 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15555,7 +15439,7 @@
 		)
 		(uuid "4d29d21c-b4e4-48d9-8378-d4d2cddbf05a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 152.4 0)
+			(at 254 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17109,7 +16993,7 @@
 	)
 	(global_label "DDR_CKE"
 		(shape bidirectional)
-		(at 255.27 153.67 90)
+		(at 241.3 135.89 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17119,7 +17003,7 @@
 		)
 		(uuid "bb59b1e8-96ac-40d2-9ed6-ee165b635a60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 255.27 153.67 0)
+			(at 241.3 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17316,7 +17200,7 @@
 	)
 	(global_label "DDR_RESETN"
 		(shape bidirectional)
-		(at 261.62 153.67 90)
+		(at 247.65 135.89 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17326,7 +17210,7 @@
 		)
 		(uuid "cd5eff8f-602d-4e73-9520-3a9924266308")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 261.62 153.67 0)
+			(at 247.65 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17385,7 +17269,7 @@
 	)
 	(global_label "DDR_CLKN"
 		(shape bidirectional)
-		(at 267.97 157.48 270)
+		(at 254 139.7 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17395,7 +17279,7 @@
 		)
 		(uuid "ced9ed62-348b-489b-9e06-bfeef7bd0c95")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.97 157.48 0)
+			(at 254 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18493,7 +18377,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 232.41 158.75 0)
+		(at 218.44 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18503,7 +18387,7 @@
 		(dnp no)
 		(uuid "12f0edb0-df2d-4c6b-a85b-f3b1cfc67ea3")
 		(property "Reference" "R328"
-			(at 233.68 157.48 0)
+			(at 219.71 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18514,7 +18398,7 @@
 			)
 		)
 		(property "Value" "240"
-			(at 233.68 160.02 0)
+			(at 219.71 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18525,7 +18409,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 232.41 158.75 0)
+			(at 218.44 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18536,7 +18420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 158.75 0)
+			(at 218.44 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18547,7 +18431,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 158.75 0)
+			(at 218.44 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18645,87 +18529,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
 					(reference "#PWR05062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_device:C")
-		(at 224.79 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1ccc8e01-89ed-452d-9ab9-a690659e0ce2")
-		(property "Reference" "C314"
-			(at 226.06 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 226.06 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:chip1608b"
-			(at 224.79 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60eda4cf-8b92-4bd7-a111-e005cdca4927")
-		)
-		(pin "2"
-			(uuid "3945eb73-8ab3-41ab-9402-52ee4430b464")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "C314")
 					(unit 1)
 				)
 			)
@@ -19053,7 +18856,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 261.62 156.21 0)
+		(at 247.65 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19063,7 +18866,7 @@
 		(dnp no)
 		(uuid "2d364924-673d-4b36-a4bd-be319bc89e3d")
 		(property "Reference" "R327"
-			(at 262.89 154.94 0)
+			(at 248.92 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19074,7 +18877,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 262.89 157.48 0)
+			(at 248.92 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19085,7 +18888,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 261.62 156.21 0)
+			(at 247.65 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19096,7 +18899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 156.21 0)
+			(at 247.65 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19107,7 +18910,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 156.21 0)
+			(at 247.65 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20324,83 +20127,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ACROSS_V3:PWR_VTT_DDR")
-		(at 224.79 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "672871fd-098f-464c-ae3b-25ee854c70e3")
-		(property "Reference" "#PWR05052"
-			(at 224.79 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VTT_DDR"
-			(at 224.79 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "05ec6dd3-68c4-4218-a84d-ecd3f16312c9")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "#PWR05052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:C")
 		(at 78.74 182.88 0)
 		(unit 1)
@@ -21197,7 +20923,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 238.76 161.29 0)
+		(at 224.79 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21207,7 +20933,7 @@
 		(dnp no)
 		(uuid "885b65d4-3d7c-480c-8328-24dcd0d4eb3c")
 		(property "Reference" "#PWR05058"
-			(at 238.76 161.29 0)
+			(at 224.79 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21218,7 +20944,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.76 165.1 0)
+			(at 224.79 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21229,7 +20955,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 161.29 0)
+			(at 224.79 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21240,7 +20966,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 161.29 0)
+			(at 224.79 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21251,7 +20977,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.76 161.29 0)
+			(at 224.79 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21825,87 +21551,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0my_device:C")
-		(at 218.44 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a5d4c986-76b5-4f56-ab54-cb59c01a77b7")
-		(property "Reference" "C313"
-			(at 219.71 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 219.71 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "01_MY:chip1608b"
-			(at 218.44 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c035ae7-cd55-4b94-82d6-765a6f2fca30")
-		)
-		(pin "2"
-			(uuid "8607eb76-e2c1-4d53-beca-2af314fd0c8f")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "C313")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0my_device:R")
 		(at 226.06 76.2 0)
 		(unit 1)
@@ -22221,83 +21866,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
 					(reference "R324")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ACROSS_V3:PWR_VTT_DDR")
-		(at 218.44 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3ae246c-5006-4ef3-ba84-1ace3e036b68")
-		(property "Reference" "#PWR05050"
-			(at 218.44 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VTT_DDR"
-			(at 218.44 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d7377d41-1a42-4208-9c75-f34f5bd4744d")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "#PWR05050")
 					(unit 1)
 				)
 			)
@@ -22784,7 +22352,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 232.41 161.29 0)
+		(at 218.44 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22794,7 +22362,7 @@
 		(dnp no)
 		(uuid "cf9b22f5-ab41-4475-8981-0ace7f4cc717")
 		(property "Reference" "#PWR05056"
-			(at 232.41 161.29 0)
+			(at 218.44 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22805,7 +22373,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 165.1 0)
+			(at 218.44 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22816,7 +22384,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 161.29 0)
+			(at 218.44 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22827,7 +22395,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 161.29 0)
+			(at 218.44 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22838,7 +22406,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 232.41 161.29 0)
+			(at 218.44 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22862,7 +22430,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 255.27 158.75 0)
+		(at 241.3 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22872,7 +22440,7 @@
 		(dnp no)
 		(uuid "d0bee42e-5f90-468a-99a3-e64308850b18")
 		(property "Reference" "#PWR05054"
-			(at 255.27 158.75 0)
+			(at 241.3 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22883,7 +22451,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 162.56 0)
+			(at 241.3 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22894,7 +22462,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 158.75 0)
+			(at 241.3 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22905,7 +22473,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 158.75 0)
+			(at 241.3 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22916,7 +22484,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 158.75 0)
+			(at 241.3 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23102,7 +22670,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 267.97 154.94 0)
+		(at 254 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23112,7 +22680,7 @@
 		(dnp no)
 		(uuid "df76a4ba-d411-41b4-a3c7-842f52e9fa1d")
 		(property "Reference" "R325"
-			(at 269.24 153.67 0)
+			(at 255.27 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23123,7 +22691,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 269.24 156.21 0)
+			(at 255.27 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23134,7 +22702,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 267.97 154.94 0)
+			(at 254 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23145,7 +22713,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 154.94 0)
+			(at 254 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23156,7 +22724,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 267.97 154.94 0)
+			(at 254 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23176,162 +22744,6 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
 					(reference "R325")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:GND")
-		(at 224.79 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1d13020-b53f-4600-a73e-7da466f71a41")
-		(property "Reference" "#PWR05053"
-			(at 224.79 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 224.79 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b269d952-1ea8-49c4-87ba-5de48680fd20")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "#PWR05053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0my_schematic:GND")
-		(at 218.44 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e71315c7-7860-4e83-9b14-6669b00b3405")
-		(property "Reference" "#PWR05051"
-			(at 218.44 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 218.44 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f870283a-cecb-4006-b56d-0ba7e72a49be")
-		)
-		(instances
-			(project "ACROSS_V3"
-				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/8deaba08-2940-5d42-9d0d-86b0d70d9aad"
-					(reference "#PWR05051")
 					(unit 1)
 				)
 			)
@@ -23868,7 +23280,7 @@
 	)
 	(symbol
 		(lib_id "0my_schematic:GND")
-		(at 261.62 158.75 0)
+		(at 247.65 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23878,7 +23290,7 @@
 		(dnp no)
 		(uuid "eaf55115-5dc5-4643-beec-b8e5d5a1715d")
 		(property "Reference" "#PWR05055"
-			(at 261.62 158.75 0)
+			(at 247.65 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23889,7 +23301,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 162.56 0)
+			(at 247.65 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23900,7 +23312,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 158.75 0)
+			(at 247.65 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23911,7 +23323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 158.75 0)
+			(at 247.65 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23922,7 +23334,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 158.75 0)
+			(at 247.65 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23946,7 +23358,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:R")
-		(at 255.27 156.21 0)
+		(at 241.3 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23956,7 +23368,7 @@
 		(dnp no)
 		(uuid "ec288175-8d15-4a58-b160-521897e978f0")
 		(property "Reference" "R326"
-			(at 256.54 154.94 0)
+			(at 242.57 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23967,7 +23379,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 256.54 157.48 0)
+			(at 242.57 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23978,7 +23390,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 255.27 156.21 0)
+			(at 241.3 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23989,7 +23401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 156.21 0)
+			(at 241.3 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24000,7 +23412,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 255.27 156.21 0)
+			(at 241.3 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24027,7 +23439,7 @@
 	)
 	(symbol
 		(lib_id "ACROSS_V3:PWR_VREF_DDR")
-		(at 238.76 156.21 0)
+		(at 224.79 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24037,7 +23449,7 @@
 		(dnp no)
 		(uuid "ec2a6d56-374d-417d-ad15-40a7e952ee23")
 		(property "Reference" "#PWR05057"
-			(at 238.76 156.21 0)
+			(at 224.79 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24048,7 +23460,7 @@
 			)
 		)
 		(property "Value" "VREF_DDR"
-			(at 238.76 152.4 0)
+			(at 224.79 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24058,7 +23470,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 156.21 0)
+			(at 224.79 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24069,7 +23481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 156.21 0)
+			(at 224.79 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24080,7 +23492,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.76 156.21 0)
+			(at 224.79 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24347,7 +23759,7 @@
 	)
 	(symbol
 		(lib_id "0my_device:C")
-		(at 238.76 158.75 0)
+		(at 224.79 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24357,7 +23769,7 @@
 		(dnp no)
 		(uuid "f2a4a87e-3e76-489b-8866-5321d2112ce0")
 		(property "Reference" "C315"
-			(at 240.03 157.48 0)
+			(at 226.06 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24368,7 +23780,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 240.03 160.02 0)
+			(at 226.06 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24379,7 +23791,7 @@
 			)
 		)
 		(property "Footprint" "01_MY:chip1608b"
-			(at 238.76 158.75 0)
+			(at 224.79 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24390,7 +23802,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 158.75 0)
+			(at 224.79 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24401,7 +23813,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 238.76 158.75 0)
+			(at 224.79 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

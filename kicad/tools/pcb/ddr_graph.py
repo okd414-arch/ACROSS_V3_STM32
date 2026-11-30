@@ -5,7 +5,7 @@ import collections, heapq, math
 import pcbnew
 
 T = pcbnew.ToMM
-Z = {pcbnew.F_Cu: 0.0, pcbnew.In2_Cu: 0.25, pcbnew.In5_Cu: 1.31, pcbnew.B_Cu: 1.54}
+Z = {pcbnew.F_Cu: 0.0, pcbnew.In1_Cu: 0.134, pcbnew.In2_Cu: 0.25, pcbnew.In3_Cu: 0.622, pcbnew.In4_Cu: 0.937, pcbnew.In5_Cu: 1.31, pcbnew.In6_Cu: 1.424, pcbnew.B_Cu: 1.54}  # 8 層の積層 JLC08161H-3313 の層の高さ (mm)
 CU = list(Z)
 
 
