@@ -11988,7 +11988,7 @@
 		)
 		(uuid "c7596e6f-2352-564a-b3b7-60592c8c0aab")
 	)
-	(text "SoC 電源ピン・デカップリング (EV1 MB1263 p.4)、システム系 (p.3)、状態LED、SWD\n・同名の電源ピンはシンボル内で束ねてある。デカップリングはEV1と同数で、BGAの直下 (裏面) に置く (0402、ユーザー了承)\n・VBAT: RTCバッテリなしでVDDへ (仮)。VDDA/VREF+: PMIC LDO1\n・SWDは専用ピン JTMS-SWDIO (E17) / JTCK-SWCLK (D17)。PDR_ON / PDR_ON_CORE はVDD、BYPASS_REG1V8 はGND"
+	(text "SoC 電源ピン・デカップリング (EV1 MB1263 p.4)、システム系 (p.3)、状態LED、SWD\n・同名の電源ピンはシンボル内で束ねてある。デカップリングはEV1と同数で、0603を表面に置く (裏面は C231・C233〜C235 のみ)\n・VBAT: RTCバッテリなしでVDDへ (仮)。VDDA/VREF+: PMIC LDO1\n・SWDは専用ピン JTMS-SWDIO (E17) / JTCK-SWCLK (D17)。PDR_ON / PDR_ON_CORE はVDD、BYPASS_REG1V8 はGND"
 		(exclude_from_sim no)
 		(at 17.78 26.67 0)
 		(effects
@@ -13080,7 +13080,7 @@
 			)
 		)
 	)
-	(global_label "USB2_DM"
+	(global_label "USB2_DN"
 		(shape bidirectional)
 		(at 204.47 123.19 0)
 		(fields_autoplaced yes)
@@ -13092,7 +13092,7 @@
 		)
 		(uuid "3798ffa3-fda1-5cd4-a773-4b51822c5342")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.47 123.19 0)
+			(at 214.5627 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13100,6 +13100,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -13333,7 +13334,7 @@
 			)
 		)
 	)
-	(global_label "USB1_DM"
+	(global_label "USB1_DN"
 		(shape bidirectional)
 		(at 204.47 118.11 0)
 		(fields_autoplaced yes)
@@ -13345,7 +13346,7 @@
 		)
 		(uuid "fc29b6a9-7c7e-5075-9cd9-edf3524b22b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.47 118.11 0)
+			(at 214.5627 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13353,6 +13354,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)

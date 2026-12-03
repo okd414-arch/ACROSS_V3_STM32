@@ -3816,6 +3816,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -6096,7 +6262,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "絶縁ドメインA (サーボアンプ側)。電源: +24V → B2409S (9V) → SY8113 ×2 (+5V_A、+3.3V_A)\nエンコーダ A/B/Z: RS-422 → AM26LV32 (120Ω終端) → CA-IS3741 → SoC。Z相はスライドスイッチで RS-422 / OC (24V、EL817) を選ぶ (OC側は論理反転)\nパルス・方向: SoC → CA-IS3720 → AM26C31 (5V駆動、終端なし)。M_DIR_OC: EL817 (OC出力)。外部線にSM712\n要確認: 絶縁DC-DC・スライドスイッチ・端子のフットプリント、OC/24V入力のTVS (B7)"
+	(text "絶縁ドメインA (サーボアンプ側)。電源: +24V → B2409S (9V) → SY8113 ×2 (+5V_A、+3.3V_A)\nエンコーダ A/B/Z: RS-422 → AM26LV32 (120Ω終端、SW602で切替) → CA-IS3741 → SoC。Z相はスライドスイッチで RS-422 / OC (24V、EL817) を選ぶ (OC側は論理反転)\nパルス・方向: SoC → CA-IS3720 → AM26C31 (5V駆動、終端なし)。M_DIR_OC: EL817 (OC出力、TVS D611)。RS-422線にSM712\n要確認: 端子の実部品 (XY308-2.54を仮定)、フットプリントと実物の照合。Z相OC入力にTVSなし"
 		(exclude_from_sim no)
 		(at 16.51 17.78 0)
 		(effects
@@ -6136,6 +6302,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c8d8c62-bb47-43ed-a882-c98cae669cb3")
+	)
+	(junction
+		(at 267.97 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e885bad-63fd-4ade-a355-a72471c1605a")
 	)
 	(junction
 		(at 153.67 35.56)
@@ -6196,6 +6368,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b141c7ff-82b9-4818-b4f9-85c9881e7aad")
+	)
+	(junction
+		(at 267.97 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3e1a0be-1671-48a0-b373-00d71f596188")
 	)
 	(junction
 		(at 104.14 33.02)
@@ -6276,6 +6454,16 @@
 	(no_connect
 		(at 138.43 90.17)
 		(uuid "f3d9df65-812c-5d30-be1e-5357f2589814")
+	)
+	(wire
+		(pts
+			(xy 267.97 123.19) (xy 267.97 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00916a73-ab2e-4f6d-952d-a7be8be153b0")
 	)
 	(wire
 		(pts
@@ -6579,6 +6767,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 134.62) (xy 270.51 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "381fe7ed-72ce-40de-bb96-7c13efc3eb6a")
+	)
+	(wire
+		(pts
 			(xy 132.08 30.48) (xy 139.7 30.48)
 		)
 		(stroke
@@ -6829,6 +7027,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 123.19) (xy 270.51 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "757d357d-7ff6-409d-a5a5-a2e4ac8bb94a")
+	)
+	(wire
+		(pts
 			(xy 121.92 179.07) (xy 128.27 179.07)
 		)
 		(stroke
@@ -6859,16 +7067,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 129.54) (xy 267.97 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7fa858cb-45c6-5166-9dbb-7cbb04f896f5")
-	)
-	(wire
-		(pts
 			(xy 62.23 142.24) (xy 67.31 142.24)
 		)
 		(stroke
@@ -6879,7 +7077,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 134.62) (xy 270.51 134.62)
+			(xy 265.43 134.62) (xy 267.97 134.62)
 		)
 		(stroke
 			(width 0)
@@ -7129,7 +7327,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 129.54) (xy 267.97 123.19)
+			(xy 265.43 129.54) (xy 265.43 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7229,7 +7427,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 123.19) (xy 270.51 123.19)
+			(xy 265.43 123.19) (xy 267.97 123.19)
 		)
 		(stroke
 			(width 0)
@@ -7296,16 +7494,6 @@
 			(type default)
 		)
 		(uuid "d6493a53-acc4-4059-9f63-2b3510a2d3e5")
-	)
-	(wire
-		(pts
-			(xy 251.46 129.54) (xy 250.19 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7450350-67b5-5624-acff-31b91bc45fa0")
 	)
 	(wire
 		(pts
@@ -7376,6 +7564,16 @@
 			(type default)
 		)
 		(uuid "e2687780-4a41-41e3-954d-c92e32a547ee")
+	)
+	(wire
+		(pts
+			(xy 250.19 134.62) (xy 251.46 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2a27222-aa69-46ac-a5b3-ee486d39ee11")
 	)
 	(wire
 		(pts
@@ -8582,7 +8780,7 @@
 		(dnp no)
 		(uuid "0f09d2a6-ecfb-56ea-8b5e-e4f947c58d0f")
 		(property "Reference" "J602"
-			(at 273.05 109.22 0)
+			(at 274.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8592,8 +8790,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "サーボ出力 (ユーロブロック)"
-			(at 273.05 128.27 0)
+		(property "Value" "駆動出力 (ユーロブロック)"
+			(at 261.62 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9936,6 +10134,96 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/273867c8-f6d5-5c8f-a28f-8861cea0a460"
 					(reference "#PWR08066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 267.97 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "303bf37e-0eda-483a-a509-0e7a5e5417f8")
+		(property "Reference" "D611"
+			(at 270.51 128.27 270)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMF26A (TVS)"
+			(at 274.32 133.35 270)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 267.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 267.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C123789"
+			(at 267.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bea182c1-8ddf-4fab-8428-f2def7352746")
+		)
+		(pin "2"
+			(uuid "8531eeaa-b392-4854-8006-ed5d1ba35882")
+		)
+		(instances
+			(project "ACROSS_V3"
+				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/273867c8-f6d5-5c8f-a28f-8861cea0a460"
+					(reference "D611")
 					(unit 1)
 				)
 			)
@@ -12397,7 +12685,7 @@
 		(dnp no)
 		(uuid "62c2214d-3090-5c29-85b8-a5f944c8776b")
 		(property "Reference" "U605"
-			(at 81.28 146.05 0)
+			(at 81.28 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15817,7 +16105,7 @@
 	)
 	(symbol
 		(lib_id "Isolator:EL817")
-		(at 259.08 132.08 0)
+		(at 257.81 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15827,7 +16115,7 @@
 		(dnp no)
 		(uuid "d1ee3822-d2ae-54ac-8c00-c3b90dfa8587")
 		(property "Reference" "U609"
-			(at 254 127 0)
+			(at 252.73 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15838,7 +16126,7 @@
 			)
 		)
 		(property "Value" "EL817S1(B)(TU)-F"
-			(at 254 137.16 0)
+			(at 252.73 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15849,7 +16137,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:SMDIP-4_W7.62mm"
-			(at 259.08 132.08 0)
+			(at 257.81 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15860,7 +16148,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 132.08 0)
+			(at 257.81 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +16159,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 132.08 0)
+			(at 257.81 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15882,7 +16170,7 @@
 			)
 		)
 		(property "LCSC" "C63268"
-			(at 259.08 132.08 0)
+			(at 257.81 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

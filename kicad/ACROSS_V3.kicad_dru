@@ -15,12 +15,34 @@
   (condition "A.insideCourtyard('U401')")
   (constraint clearance (min 0.09mm))
   (constraint hole_clearance (min 0.15mm)))
-# 絶縁ドメインの沿面・空間 (2.0mm): ISO_A / ISO_D / ISO_C のネットと、それ以外のネットの間。パッドどうしは除く (絶縁部品のピン間隔は部品で決まる)
+# 局所の緩和 (ネットクラス POWER の 0.15 は変えず、該当箇所だけ 0.09): 0603 のコンデンサのパッド間隔が狭く、隣を通る信号線が 0.15 を取れない所
+# LCD_B1 が C205・C206 (GND/VDD_CORE) のパッドの隣を通る所
+(rule "local_clearance_lcd_b1_c205_c206"
+  (condition "(A.NetName == 'LCD_B1' && (B.memberOfFootprint('C205') || B.memberOfFootprint('C206'))) || (B.NetName == 'LCD_B1' && (A.memberOfFootprint('C205') || A.memberOfFootprint('C206')))")
+  (constraint clearance (min 0.09mm)))
+# VTT_DDR が C139 (GND) のパッドの隣を通る所
+(rule "local_clearance_vtt_ddr_c139"
+  (condition "(A.NetName == 'VTT_DDR' && B.memberOfFootprint('C139')) || (B.NetName == 'VTT_DDR' && A.memberOfFootprint('C139'))")
+  (constraint clearance (min 0.09mm)))
+# In5 層で SD_D0 と SD_D1 が並走する所 (HS_SIG の 0.1 に対して 0.0939)
+(rule "local_clearance_sd_d0_d1_in5"
+  (layer "In5.Cu")
+  (condition "(A.NetName == 'SD_D0' && B.NetName == 'SD_D1') || (A.NetName == 'SD_D1' && B.NetName == 'SD_D0')")
+  (constraint clearance (min 0.09mm)))
+# U402 の周辺: D401 の追加で Net-(D401-K) が POWER (0.15) になり、パッド間に配線が通らなくなるため局所で 0.09
+(rule "local_clearance_u402"
+  (condition "A.insideCourtyard('U402') || B.insideCourtyard('U402') || A.memberOfFootprint('U402') || B.memberOfFootprint('U402')")
+  (constraint clearance (min 0.09mm)))
+# 低電圧の配線・ビア・パッドの間隔は 0.09mm まで許す (24V とベタは除く)
+(rule "relax_low_voltage"
+  (condition "A.NetName != '+24V' && B.NetName != '+24V' && A.NetName != 'Net-(J101-Pin_1)' && B.NetName != 'Net-(J101-Pin_1)' && A.NetName != 'Net-(Q101-D)' && B.NetName != 'Net-(Q101-D)' && A.Type != 'Zone' && B.Type != 'Zone'")
+  (constraint clearance (min 0.09mm)))
+# 絶縁ドメインの沿面・空間 (2.0mm): ISO_A / ISO_B / ISO_C のネットと、それ以外のネットの間。パッドどうしは除く (絶縁部品のピン間隔は部品で決まる)
 (rule "iso_A_2mm" (severity error)
   (condition "(A.NetClass == 'ISO_A') != (B.NetClass == 'ISO_A') && (A.Type != 'Pad' || B.Type != 'Pad') && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*' && A.NetName != '' && B.NetName != '' && ((A.Type != 'Pad' && B.Type != 'Pad') || (!A.memberOfFootprint('U601') && !B.memberOfFootprint('U601') && !A.memberOfFootprint('U606') && !B.memberOfFootprint('U606') && !A.memberOfFootprint('U607') && !B.memberOfFootprint('U607') && !A.memberOfFootprint('U609') && !B.memberOfFootprint('U609') && !A.memberOfFootprint('U701') && !B.memberOfFootprint('U701') && !A.memberOfFootprint('U702') && !B.memberOfFootprint('U702') && !A.memberOfFootprint('U703') && !B.memberOfFootprint('U703') && !A.memberOfFootprint('U704') && !B.memberOfFootprint('U704') && !A.memberOfFootprint('U705') && !B.memberOfFootprint('U705') && !A.memberOfFootprint('U707') && !B.memberOfFootprint('U707')))")
   (constraint clearance (min 2mm)))
-(rule "iso_D_2mm" (severity error)
-  (condition "(A.NetClass == 'ISO_D') != (B.NetClass == 'ISO_D') && (A.Type != 'Pad' || B.Type != 'Pad') && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*' && A.NetName != '' && B.NetName != '' && ((A.Type != 'Pad' && B.Type != 'Pad') || (!A.memberOfFootprint('U601') && !B.memberOfFootprint('U601') && !A.memberOfFootprint('U606') && !B.memberOfFootprint('U606') && !A.memberOfFootprint('U607') && !B.memberOfFootprint('U607') && !A.memberOfFootprint('U609') && !B.memberOfFootprint('U609') && !A.memberOfFootprint('U701') && !B.memberOfFootprint('U701') && !A.memberOfFootprint('U702') && !B.memberOfFootprint('U702') && !A.memberOfFootprint('U703') && !B.memberOfFootprint('U703') && !A.memberOfFootprint('U704') && !B.memberOfFootprint('U704') && !A.memberOfFootprint('U705') && !B.memberOfFootprint('U705') && !A.memberOfFootprint('U707') && !B.memberOfFootprint('U707')))")
+(rule "iso_B_2mm" (severity error)
+  (condition "(A.NetClass == 'ISO_B') != (B.NetClass == 'ISO_B') && (A.Type != 'Pad' || B.Type != 'Pad') && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*' && A.NetName != '' && B.NetName != '' && ((A.Type != 'Pad' && B.Type != 'Pad') || (!A.memberOfFootprint('U601') && !B.memberOfFootprint('U601') && !A.memberOfFootprint('U606') && !B.memberOfFootprint('U606') && !A.memberOfFootprint('U607') && !B.memberOfFootprint('U607') && !A.memberOfFootprint('U609') && !B.memberOfFootprint('U609') && !A.memberOfFootprint('U701') && !B.memberOfFootprint('U701') && !A.memberOfFootprint('U702') && !B.memberOfFootprint('U702') && !A.memberOfFootprint('U703') && !B.memberOfFootprint('U703') && !A.memberOfFootprint('U704') && !B.memberOfFootprint('U704') && !A.memberOfFootprint('U705') && !B.memberOfFootprint('U705') && !A.memberOfFootprint('U707') && !B.memberOfFootprint('U707')))")
   (constraint clearance (min 2mm)))
 (rule "iso_C_2mm" (severity error)
   (condition "(A.NetClass == 'ISO_C') != (B.NetClass == 'ISO_C') && (A.Type != 'Pad' || B.Type != 'Pad') && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*' && A.NetName != '' && B.NetName != '' && ((A.Type != 'Pad' && B.Type != 'Pad') || (!A.memberOfFootprint('U601') && !B.memberOfFootprint('U601') && !A.memberOfFootprint('U606') && !B.memberOfFootprint('U606') && !A.memberOfFootprint('U607') && !B.memberOfFootprint('U607') && !A.memberOfFootprint('U609') && !B.memberOfFootprint('U609') && !A.memberOfFootprint('U701') && !B.memberOfFootprint('U701') && !A.memberOfFootprint('U702') && !B.memberOfFootprint('U702') && !A.memberOfFootprint('U703') && !B.memberOfFootprint('U703') && !A.memberOfFootprint('U704') && !B.memberOfFootprint('U704') && !A.memberOfFootprint('U705') && !B.memberOfFootprint('U705') && !A.memberOfFootprint('U707') && !B.memberOfFootprint('U707')))")

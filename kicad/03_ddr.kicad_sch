@@ -14214,7 +14214,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "DDR3L (SoC側) と終端 (EV1 MB1263 p.8 に倣う)。メモリは1個 (U301)\nアドレス・コマンド: 56Ω で VTT_DDR へ終端 (8Gb品のためA15も終端、R331)。CLK: 100Ω 差動終端\nCKE・RESETN: 10kでプルダウン。VTT_DDR: 56Ω ×25、100nF ×12 + 22uF ×2"
+	(text "DDR3L の直列抵抗と周辺 (EV1 MB1263 p.8 を参考、1個構成は AN5122 3.2節)。メモリは1個 (U301)\nアドレス・コマンド: 33Ω 直列抵抗 ×25 (R301〜R324、A15は R331)。CLK: 100Ω 差動終端 (R325)\nCKE・RESETN: 10kでプルダウン。VTT終端なし (VTT_DDR は C136 のみで負荷なし)"
 		(exclude_from_sim no)
 		(at 182.88 26.67 0)
 		(effects

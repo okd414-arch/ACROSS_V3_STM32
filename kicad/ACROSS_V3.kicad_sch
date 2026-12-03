@@ -11,7 +11,7 @@
 		(company "ACROSS V3")
 	)
 	(lib_symbols)
-	(text "ACROSS V3 (STM32MP157AAA3) 回路図\n24V入力 / STPMIC1 / DDR3L×2 / eMMC / LAN8720A / RGBパネル / 絶縁ドメインA〜D"
+	(text "ACROSS V3 (STM32MP157AAA3) 回路図\n24V入力 / STPMIC1 / DDR3L×1 / eMMC / LAN8720A / RGBパネル / 絶縁ドメインA〜C"
 		(exclude_from_sim no)
 		(at 22.86 25.4 0)
 		(effects
@@ -176,7 +176,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "3bfaa551-c7ce-5ef3-9638-3fd775794cd5")
-		(property "Sheetname" "07 GPS小基板接続・絶縁ドメインC (OC出力)・D (モニタTTL)"
+		(property "Sheetname" "07 GPS小基板接続・絶縁ドメインC (OC出力)・B (モニタTTL)"
 			(at 190.5 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -187,7 +187,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "07_gps_domC_D.kicad_sch"
+		(property "Sheetfile" "07_gps_domC_B.kicad_sch"
 			(at 190.5 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)

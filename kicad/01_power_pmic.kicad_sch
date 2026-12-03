@@ -5659,7 +5659,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "5V eFuse の設定\nUVLO: 1.2V×(33k+12k)/12k = 4.5V\nILIM: 2000/(I−0.04) → 560Ω で約3.61A"
+	(text "5V eFuse の設定\nUVLO: 1.2V×(33k+12k)/12k = 4.5V\nILIM: 2000/(I−0.04) → 820Ω 約2.48A (式未確認)"
 		(exclude_from_sim no)
 		(at 132.08 173.99 0)
 		(effects
@@ -5670,7 +5670,7 @@
 		)
 		(uuid "41772016-8ec6-5380-8844-cebbd9606ea0")
 	)
-	(text "PMIC STPMIC1APQR (EV1 MB1263 p.5 を転記)。インダクタは全て 1uH (DFE252012P-1R0M 相当、2520)。レール割当は「PMICレール割当と電源設計方針.md」\nBUCK1=VDD_CORE\nBUCK2=VDD_DDR\nBUCK3=VDD (SoC IO 3.3V)\nBUCK4=+3.3V (周辺)\nLDO1=VDDA\nLDO3=VTT_DDR、\nLDO4=VDD_USB、LDO5=VDD_SD、VREF=VREF_DDR、PWR_SW2=VBUS_SW (USB-1)。LDO2/LDO6/VBUS_OTG は未使用\n要確認: STPMIC1のフットプリント、インダクタ DFE252012P-1R0M の部品番号"
+	(text "PMIC STPMIC1APQR (EV1 MB1263 p.5 を転記)。インダクタは全て 1uH (DFE252012P-1R0M 相当、2520)。レール割当は「ACROSS_V3_02_電源設計.md」\nBUCK1=VDD_CORE\nBUCK2=VDD_DDR\nBUCK3=VDD (SoC IO 3.3V)\nBUCK4=+3.3V (周辺)\nLDO1=VDDA\nLDO3=VTT_DDR (負荷なし)、\nLDO4=VDD_USB、LDO5=VDD_SD、VREF=VREF_DDR、PWR_SW2=VBUS_SW (USB-1)。LDO2/LDO6/VBUS_OTG は未使用\n要確認: インダクタ DFE252012P-1R0M の部品番号 (STPMIC1のフットプリントは作成済み)"
 		(exclude_from_sim no)
 		(at 152.4 13.97 0)
 		(effects
@@ -5736,7 +5736,7 @@
 		)
 		(uuid "89445a3e-c2c6-508a-930c-9bac981bf060")
 	)
-	(text "電源入力: DC24V (ACアダプタ 24V/2A)。設計は ACROSS_V3_24V入力電源設計.md\n上段: 入力端子 → PTC 1.1A → TVS SMBJ28A → 逆接続保護PMOS → 24V eFuse TPS26635 (39Vクランプ、UVLO 19.2V、1.8A) → +24V\n下段: +24V → 降圧 TPS54360 (500kHz) → +5V_BK → 5V eFuse TPS259531 (5.7Vクランプ、UVLO 4.49V、約3.7A) → +5V"
+	(text "電源入力: DC24V (ACアダプタ 24V/2A)。設計は ACROSS_V3_02_電源設計.md\n上段: 入力端子 → PTC 1.1A → 逆接続保護PMOS → TVS SMBJ28A → 24V eFuse TPS26635 (39Vクランプ、UVLO 19.2V、1.8A) → +24V\n下段: +24V → 降圧 TPS54360 (500kHz) → +5V_BK → 5V eFuse TPS259531 (5.7Vクランプ、UVLO 4.49V、約2.5A・式未確認) → +5V"
 		(exclude_from_sim no)
 		(at 22.86 30.48 0)
 		(effects
@@ -19963,7 +19963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d92a43a5-bfb1-42d4-b0b8-5e2521668445")
-		(property "Reference" "SH201"
+		(property "Reference" "SH101"
 			(at 152.4 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20026,7 +20026,7 @@
 		(instances
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/f7d8483c-4e1c-5712-ac00-ed544aafba91"
-					(reference "SH201")
+					(reference "SH101")
 					(unit 1)
 				)
 			)
