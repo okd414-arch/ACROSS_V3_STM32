@@ -11955,17 +11955,6 @@
 		)
 		(uuid "179660bd-4db7-5489-989e-89303c005cef")
 	)
-	(text "状態LED (緑 KT-0603YG ×2、赤 KT-0603R ×2、約5mA)"
-		(exclude_from_sim no)
-		(at 224.79 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "64e2a775-0fc2-5a49-864c-45b089fee2c5")
-	)
 	(text "VDD_CORE"
 		(exclude_from_sim no)
 		(at 128.27 29.21 0)
@@ -15081,7 +15070,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1XTV10000MDA (10MHz TCXO)"
+		(property "Value" "ECS-TXO-3225MV-100-TR"
 			(at 36.83 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15125,7 +15114,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C253701"
+		(property "LCSC" "C2442721"
 			(at 41.91 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -18155,7 +18144,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "240"
+		(property "Value" "1k"
 			(at 231.14 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25300,7 +25289,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "250"
+		(property "Value" "1k"
 			(at 261.62 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28372,7 +28361,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "250"
+		(property "Value" "1k"
 			(at 276.86 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29061,7 +29050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "240"
+		(property "Value" "1k"
 			(at 246.38 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -45,22 +45,24 @@
 
 ### J701 GPS 小基板 (2.54mm 1×10 ピンヘッダ、下辺。絶縁なし)
 
-| ピン | 信号 | 直列抵抗 | SoC 側のネット |
-|---|---|---|---|
-| 1 | +5V | — | 電源供給 |
-| 2 | GND | — | |
-| 3 | 10MPPS | R701 33Ω | GPS_10MPPS (TP701、JP201 の 3 番) |
-| 4 | GND | — | |
-| 5 | 1PPS | R702 33Ω | GPS_1PPS (TP702) |
-| 6 | LOCK | R703 33Ω | GPS_LOCK |
-| 7 | ALM_N | R704 33Ω | GPS_ALM_N |
-| 8 | GPS_TXD (SoC が送信) | R705 33Ω | GPS_TXD |
-| 9 | GPS_RXD (SoC が受信) | R706 33Ω | GPS_RXD |
-| 10 | GND | — | |
+| ピン | J701 側のネット | 向き | 直列抵抗 | U711 | SoC 側のネット |
+|---|---|---|---|---|---|
+| 1 | +5V | 電源供給 | — | — | |
+| 2 | GND | | — | — | |
+| 3 | GF_10M | 小基板 → SoC | R701 33Ω | A0 → Y0 | GPS_10MPPS (TP701、JP201 の 3 番) |
+| 4 | GND | | — | — | |
+| 5 | GF_1PPS | 小基板 → SoC | R702 33Ω | A1 → Y1 | GPS_1PPS (TP702) |
+| 6 | GF_LOCK | 小基板 → SoC | R703 33Ω | A2 → Y2 | GPS_LOCK |
+| 7 | GF_ALM_N | 小基板 → SoC | R704 33Ω | A3 → Y3 | GPS_ALM_N |
+| 8 | GF_TXD (小基板が送信) | 小基板 → SoC | R705 33Ω | A4 → Y4 | UART7_RX |
+| 9 | GF_RXD (小基板が受信) | SoC → 小基板 | R706 33Ω | Y5 ← A5 | UART7_TX |
+| 10 | GND | | — | — | |
 
 - 意図 (ユーザー): 1・2 は電源、**3・4 はケーブルをツイストして 10MPPS の品質を上げる**、5〜7 は低速、8〜10 は UART。
-- TXD / RXD の名前は **SoC 基準**。
-- ESD 保護は U709 (SRV05-4: 10MPPS、1PPS、LOCK、ALM_N) と U710 (USBLC6-2SC6: TXD、RXD)。VCC は +5V (3.3V 信号を、5V の信号にも対応できるように +5V でクランプ)。**SoC 側の入力が 5V を受けられるかは未確認**。
+- 名前の基準: **`GF_` は小基板 (GPS モジュール) 基準**、**`UART7_` は SoC 基準**。8 番が小基板の送信、9 番が小基板の受信。
+- **U711 (TC74LCX541F、電源 VDD)**: 小基板の信号が 3.3V でも 5V でも受けられるバッファ (入力は 5V 対応)。SoC へ出る信号は VDD レベル。9 番への出力も VDD レベル。G1・G2 と未使用の A6・A7 は GND、C710 100nF。
+- プルダウン 10k: R718〜R722 (U711 の A0〜A4)、R723 (UART7_TX)。
+- ESD 保護は U709 (SRV05-4: 10MPPS、1PPS、LOCK、ALM_N) と U710 (USBLC6-2SC6: 8・9 番)。VCC は +5V (5V の信号にも対応するため +5V でクランプ)。
 - 小基板側のコネクタとの対応は未確認。
 
 ### その他のコネクタ・スイッチ
@@ -135,7 +137,7 @@
 | 機能 | ピン (ボール) |
 |---|---|
 | HSE_IN | PH0-OSC_IN (T1) |
-| GPS UART7 | RX = PE7 (W10、GPS_RXD)、TX = PE8 (Y12、GPS_TXD)。gpsd / chrony |
+| GPS UART7 | RX = PE7 (W10、UART7_RX)、TX = PE8 (Y12、UART7_TX)。gpsd / chrony |
 | GPS 1PPS / LOCK / ALM_N | PG3 (U4、pps-gpio。PH12 と同じネット) / PG0 (W5) / PG1 (Y4) |
 | デバッグ UART4 | TX = PG11 (U11)、RX = PB2 (V13) |
 | Ethernet RMII | REF_CLK PA1 (V4)、MDIO PA2 (AB2)、MDC PC1 (AB3)、CRS_DV PA7 (Y9)、RXD0 PC4 (AB6)、RXD1 PC5 (AA6)、TX_EN PB11 (Y5)、TXD0 PG13 (AA1)、TXD1 PG14 (AA2) |

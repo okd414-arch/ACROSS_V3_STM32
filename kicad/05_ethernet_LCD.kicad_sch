@@ -5472,7 +5472,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Ethernet 100Mbps: LAN8720A (RMII) + RJ45 HR911105A (トランス内蔵)\nREF_CLK: PHYが25MHz水晶から50MHzを作り nINT/REFCLKO から出力 (LED2/nINTSEL を10kでプルダウン)\nストラップ: MODE[2:0]=111 (自動ネゴ、10kプルアップ)、PHYAD0=0 (10kプルダウン)、REGOFF=0 (内部1.2V)\n要確認: 25MHz水晶 X322525MOB4SI の負荷容量と C501・C502 (22pFは仮)。RJ45のLEDは未接続"
+	(text "Ethernet 100Mbps: LAN8720A (RMII) + RJ45 HR911105A (トランス内蔵)\nREF_CLK: PHYが25MHz水晶から50MHzを作り nINT/REFCLKO から出力 (LED2/nINTSEL を10kでプルダウン)\nストラップ: MODE[2:0]=111 (自動ネゴ、10kプルアップ)、PHYAD0=0 (10kプルダウン)、REGOFF=0 (内部1.2V)\n25MHz水晶 X322525MOB4SI (CL=12pF) に合わせて C501・C502=18pF。\nXTAL2 の直列抵抗 R520=499Ω 1% (LAN8720A の CL=8〜12pF 用の回路、495〜505Ω)。\nRJ45のLEDは未接続"
 		(exclude_from_sim no)
 		(at 22.86 30.48 0)
 		(effects
@@ -5494,7 +5494,7 @@
 		)
 		(uuid "98092591-47a3-4154-8521-191437824b18")
 	)
-	(text "パネル DT050CTFT-IPS-SHB-PTS (800×480、24bit RGB、タッチ ST1633I)。FPC 45P 0.5mm (XDFC-0522-45P)\nバックライト: LED 6直×3並 (VF約18.3V、60mA)。アノード=+24V (直列47Ω)、カソード ×3 → AL5809-60 (60mA定電流) → NMOS (BL_PWM、200Hz以下)\nJ_BLTEST: アノード/カソード (AL5809の前) のテスト用2ピン。BL_EN (PE11) は未使用 (拡張用にテストポイント TP_BL_EN だけ残す)\n要確認: AL5809の許容損失 (損失は約0.17W + 47Ωで0.17W)。FPC (J502) のフットプリントは作成済み"
+	(text "パネル DT050CTFT-IPS-SHB-PTS (800×480、24bit RGB、タッチ ST1633I)。FPC 45P 0.5mm (XDFC-0522-45P)\nバックライト: LED 6直×3並 (VF約18.3V、60mA)。アノード=+24V (直列10Ω)、カソード ×3 → AL5809-60 (60mA定電流) → NMOS (BL_PWM、200Hz以下)\nJ_BLTEST: アノード/カソード (AL5809の前) のテスト用2ピン。BL_EN (PE11) は未使用 (拡張用にテストポイント TP_BL_EN だけ残す)\n要確認: AL5809の許容損失 (損失は約0.31W、直列10Ωは約0.04W)。FPC (J502) のフットプリントは作成済み"
 		(exclude_from_sim no)
 		(at 158.75 24.13 0)
 		(effects
@@ -5907,6 +5907,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 166.37) (xy 38.1 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b1e4c92-3a6d-4f18-9c25-d4a8e1f06b37")
+	)
+	(wire
+		(pts
 			(xy 118.11 158.75) (xy 123.19 158.75)
 		)
 		(stroke
@@ -6197,7 +6207,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 166.37) (xy 38.1 166.37)
+			(xy 50.8 166.37) (xy 46.99 166.37)
 		)
 		(stroke
 			(width 0)
@@ -9162,7 +9172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "18pF"
 			(at 46.99 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9718,7 +9728,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "18pF"
 			(at 24.13 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10577,6 +10587,85 @@
 			(project "ACROSS_V3"
 				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/08ba037a-d3f9-5b08-b923-84a619f922fb"
 					(reference "Y501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0my_device:R")
+		(at 44.45 166.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f9a6d14-8c3b-4e70-a1f5-6b0d9c47e582")
+		(property "Reference" "R520"
+			(at 41.91 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "499 (1%)"
+			(at 48.895 168.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "01_MY:chip1608b"
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3d58a07-1e2f-4b96-8d41-95a7f0b2c6e4")
+		)
+		(pin "2"
+			(uuid "e8047b3c-5a9d-4c12-b6f8-2d1e7a940c5b")
+		)
+		(instances
+			(project "ACROSS_V3"
+				(path "/51c71bd7-082e-50b5-bfc9-e38d265bca01/08ba037a-d3f9-5b08-b923-84a619f922fb"
+					(reference "R520")
 					(unit 1)
 				)
 			)
@@ -14922,7 +15011,7 @@
 				)
 			)
 		)
-		(property "Value" "47 (1206)"
+		(property "Value" "10 (1206)"
 			(at 210.11 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
