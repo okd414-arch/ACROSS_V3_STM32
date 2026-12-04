@@ -11,7 +11,7 @@
 		(company "ACROSS V3")
 	)
 	(lib_symbols)
-	(text "ACROSS V3 (STM32MP157AAA3) 回路図\n24V入力 / STPMIC1 / DDR3L×1 / eMMC / LAN8720A / RGBパネル / 絶縁ドメインA〜C"
+	(text "ACROSS V3 (STM32MP153DAA1) 回路図\n24V入力 / STPMIC1 / DDR3L×1 / eMMC / LAN8720A / RGBパネル / 絶縁ドメインA〜C"
 		(exclude_from_sim no)
 		(at 22.86 25.4 0)
 		(effects

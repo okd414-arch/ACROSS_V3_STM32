@@ -1,0 +1,5 @@
+﻿Comment,Designator,Footprint,LCSC,Quantity
+SWD,J201,PinHeader_1x05_P2.54mm_Vertical,C492404,1
+header_1x6,J405,PinHeader_1x06_P2.54mm_Vertical,C492405,1
+J_BLTEST,J503,PinHeader_1x02_P2.54mm_Vertical,C492401,1
+HSE_SEL,JP201,PinHeader_1x03_P2.54mm_Vertical,C2937625,1

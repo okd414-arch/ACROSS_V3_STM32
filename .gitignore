@@ -17,3 +17,13 @@ kicad/work/
 
 # メーカーのデータシート (PDF) は入れない。一覧は データシート/README.md
 データシート/*.pdf
+
+# 手元だけで使う 3D モデルと道具は入れない
+kicad/ACROSS_V3.3dshapes/ext/
+
+# 発注用プラグインの作業ファイルと展開したガーバーは入れない。
+# 発注データ (production_日付 の zip と csv) は記録として入れる
+kicad/jlcpcb/*
+!kicad/jlcpcb/production_*/
+kicad/jlcpcb/production_files/
+kicad/jlcpcb/production_*/gerber/
